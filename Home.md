@@ -1,0 +1,26 @@
+## Environment
+
+Windows 7 SP1
+ArcGIS Desktop 10.6
+
+Visual Studio Community Edition 2017
+.Net Workload
+ArcObjects SDK
+
+## History 
+
+### 2018-Apr-11
+
+Forked and trying to do first build.
+
+`Unsupported`
+`This version of Visual Studio is unable to open the following projects. The project types may not be installed or this version of Visual Studio may not support them. `
+`For more information on enabling these project types or otherwise migrating your assets, please see the details in the "Migration Report" displayed after clicking OK.`
+	 `- OrmapTaxlotEditing_Installation, "C:\GeoModel\ORMAP-Legacy\OrmapTaxlotEditing_Installation\OrmapTaxlotEditing_Installation.vdproj"`
+
+
+`No changes required`
+`These projects can be opened in Visual Studio 2015, Visual Studio 2013, Visual Studio 2012, and Visual Studio 2010 SP1 without changing them.`
+	 `- OrmapTaxlotEditing, "C:\GeoModel\ORMAP-Legacy\OrmapTaxlotEditing.sln"`
+	 `- , ""`
+
