@@ -1,11 +1,10 @@
 ## Environment
 
-Windows 7 SP1
-ArcGIS Desktop 10.6
-
-Visual Studio Community Edition 2017
-.Net Workload
-ArcObjects SDK
+Windows 7 SP1 <br />
+ArcGIS Desktop 10.6 <br />
+Visual Studio Community Edition 2017 <br />
+.Net Workload <br />
+ArcObjects SDK <br />
 
 ## History 
 
