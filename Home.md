@@ -2,9 +2,11 @@
 
 Windows 7 SP1 <br />
 ArcGIS Desktop 10.6 <br />
+
 Visual Studio Community Edition 2017 <br />
 .Net Workload <br />
 ArcObjects SDK <br />
+.Net Framework 4.7.1
 
 ## History 
 
